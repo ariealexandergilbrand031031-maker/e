@@ -1,0 +1,14 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(182, 192, 129);
+    color: aliceblue;
+}
+img{
+  display: block;
+  width: 500px;
+  align-items: center;
+}
+ol{
+   width: 20px; 
+
+}
